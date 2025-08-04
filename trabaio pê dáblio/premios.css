@@ -1,0 +1,67 @@
+#container{
+display: grid;
+grid-template-columns: 228px 700px;
+grid-template-rows: 328px 300px;
+grid-template-areas: "oscar sobreoscar"
+                     "sobrefilme sobrefilme";
+
+max-width: 500px;
+min-width: 700px;
+
+
+}
+
+#oscar{
+grid-area: oscar;
+}
+
+#sobreoscar{
+grid-area: sobreoscar;
+padding-left:20px;
+}
+
+#sobrefilme{
+grid-area: sobrefilme;
+padding-top: 15px;
+padding-left:15px;
+}
+
+
+a{
+font-size: 3vh;
+}
+
+
+@media (max-width: 977px) {
+  #container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+      "oscar"
+      "sobreoscar"
+      "sobrefilme";
+
+    max-width: 100%;
+    min-width: auto;
+    padding: 10px;
+  }
+
+  #oscar {
+    justify-self: center;
+  }
+
+  #sobreoscar,
+  #sobrefilme {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  a {
+    font-size: 2.5vh;
+  }
+}
